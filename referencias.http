@@ -1,0 +1,53 @@
+### Teste
+GET http://localhost:3000/
+
+### Criar usuário
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+  "nome": "Guilherme",
+  "email": "gui@email.com",
+  "senha": "123"
+}
+
+### Login
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+  "email": "gui@email.com",
+  "senha": "123"
+}
+
+### Criar chamado
+POST http://localhost:3000/chamados
+Content-Type: application/json
+
+{
+  "titulo": "Erro no PC",
+  "descricao": "Não liga",
+  "responsavel": "Guilherme"
+}
+
+### Listar
+GET http://localhost:3000/chamados
+
+### Buscar por ID
+GET http://localhost:3000/chamados/1
+
+### Filtrar
+GET http://localhost:3000/chamados?responsavel=Guilherme
+
+### Editar
+PUT http://localhost:3000/chamados/1
+Content-Type: application/json
+
+{
+  "titulo": "Corrigido",
+  "descricao": "Funcionando",
+  "responsavel": "Guilherme"
+}
+
+### Deletar
+DELETE http://localhost:3000/chamados/1
